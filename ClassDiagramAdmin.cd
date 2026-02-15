@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Clinic.Views.Admin.ArchivePage" BaseTypeListCollapsed="true">
+    <Position X="9.5" Y="8" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAKgAAABQAFABACAgAIABAEAAAAAAACAAAACAAAQAA=</HashCode>
+      <FileName>Views\Admin\ArchivePage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.ExaminationPage" BaseTypeListCollapsed="true">
+    <Position X="19" Y="3.25" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAIAAAAAIAAkUAAEAACAAAEAAAEBAAAA=</HashCode>
+      <FileName>Views\Admin\ExaminationPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.FinancialPage" BaseTypeListCollapsed="true">
+    <Position X="15.5" Y="13.75" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AggAAAAAAAAIAAAAAAAIAAkUBAEAACAIAEAAAEBAAAA=</HashCode>
+      <FileName>Views\Admin\FinancialPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.LogPage" BaseTypeListCollapsed="true">
+    <Position X="19" Y="10.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAAAAAAAAAAAkQAAAAAAAAAEAQAEBAAAA=</HashCode>
+      <FileName>Views\Admin\LogPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.ServicesPage" BaseTypeListCollapsed="true">
+    <Position X="12.5" Y="9.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAEIAAkUAAEAACAAAEAAAEBAAAA=</HashCode>
+      <FileName>Views\Admin\ServicesPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.StatisticPage" BaseTypeListCollapsed="true">
+    <Position X="15.5" Y="9" Width="3.25" />
+    <TypeIdentifier>
+      <HashCode>AAgAAEAAAAAAEAAAEACACAAAAAAQFACAIAABAAIAAkI=</HashCode>
+      <FileName>Views\Admin\StatisticPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.TimetablePage" BaseTypeListCollapsed="true">
+    <Position X="15.5" Y="3.25" Width="3.25" />
+    <NestedTypes>
+      <Class Name="Clinic.Views.Admin.TimetablePage.EmployeeSchedule" Collapsed="true">
+        <TypeIdentifier>
+          <NewMemberFileName>Views\Admin\TimetablePage.xaml.cs</NewMemberFileName>
+        </TypeIdentifier>
+      </Class>
+    </NestedTypes>
+    <TypeIdentifier>
+      <HashCode>AAAAAECAAAAAAEAAFCAIAAkUAQEAACAEAEAAAEBAAAA=</HashCode>
+      <FileName>Views\Admin\TimetablePage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.WorkersPage" BaseTypeListCollapsed="true">
+    <Position X="9.5" Y="12.75" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AACAAAEAAAAAAAAAAAAIgAkUCAEAACAAAEAAAEJAAAA=</HashCode>
+      <FileName>Views\Admin\WorkersPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.SecondaryWindows.ExaminationWindow" BaseTypeListCollapsed="true">
+    <Position X="19" Y="7.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAAAABAAAAAAAEAAAAAAAAAAAAAIAAAgAACAA=</HashCode>
+      <FileName>Views\Admin\SecondaryWindows\ExaminationWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.SecondaryWindows.FinancialAccountingWindow" BaseTypeListCollapsed="true">
+    <Position X="19" Y="13.75" Width="3" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAABAAAAAAAAAEAACAAIAAAAEAAIAAEAAAAAA=</HashCode>
+      <FileName>Views\Admin\SecondaryWindows\FinancialAccountingWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.SecondaryWindows.ServiceWindow" BaseTypeListCollapsed="true">
+    <Position X="12.5" Y="3.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>BAAEAgAAABAhCAAAIAQEIBAQgAAEAAAACIAAABIACAA=</HashCode>
+      <FileName>Views\Admin\SecondaryWindows\ServiceWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.SecondaryWindows.TimeWindow" BaseTypeListCollapsed="true">
+    <Position X="9.5" Y="3.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAQQAQCAABAEAAAAAAAkACAAAAAAAABAAYCBAAAAAAA=</HashCode>
+      <FileName>Views\Admin\SecondaryWindows\TimeWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Admin.SecondaryWindows.WorkerWindow" BaseTypeListCollapsed="true">
+    <Position X="12.5" Y="13.5" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>BAAAAGAAACABAAAAEAAcAAAAEAACAAACAIBAJAAAAAg=</HashCode>
+      <FileName>Views\Admin\SecondaryWindows\WorkerWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Clinic.Views.Doctor.DoctorPatientsPage" BaseTypeListCollapsed="true">
+    <Position X="8" Y="4.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAgAAAMQAAEAAAAABAAAAEAAAAA=</HashCode>
+      <FileName>Views\Doctor\DoctorPatientsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.MyListRecordsPage" BaseTypeListCollapsed="true">
+    <Position X="19.5" Y="8.75" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAACAAAAgAAAkQSAEAAAAAAAAAAEBAAAA=</HashCode>
+      <FileName>Views\Doctor\MyListRecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Doctor.Medcard.MedcardPage" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="1.25" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>EDAIAAAAAAgAAABEAAgIAEAQQgEAAQACAEAQQkBAAAA=</HashCode>
+      <FileName>Views\Doctor\MedcardPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AddDiagnosisWindow" BaseTypeListCollapsed="true">
+    <Position X="8" Y="1.25" Width="3" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAABABAAAABAAEAAAAAAAAAAAAAIAAAgAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AddDiagnosisWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AddDocumentWindow" BaseTypeListCollapsed="true">
+    <Position X="15.25" Y="8" Width="4" />
+    <TypeIdentifier>
+      <HashCode>BgAAAAAAgBAAAAAAAAAEAAAAAAAAAEABAIAAAABAAgA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AddDocumentWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AddExaminationWindow" BaseTypeListCollapsed="true">
+    <Position X="19.5" Y="6" Width="4" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAABABAAAABAAEAAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AddExaminationWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AddMedicationWindow" BaseTypeListCollapsed="true">
+    <Position X="15.25" Y="4.75" Width="4" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAEABACAAAAAAAECAAAAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AddMedicationWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AddServiceWindow" BaseTypeListCollapsed="true">
+    <Position X="8" Y="8" Width="3" />
+    <TypeIdentifier>
+      <HashCode>BAAAAAAAABABAAAABAAEAAAQAAAAAAAAAIAAAAAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AddServiceWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.AppointmentWindow" BaseTypeListCollapsed="true">
+    <Position X="19.5" Y="1" Width="4" />
+    <TypeIdentifier>
+      <HashCode>hAAABQAEAIAAAIAAAAAEEAAEQAAAICABAMAAIAAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\AppointmentWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.ViewAppointmentWindow" BaseTypeListCollapsed="true">
+    <Position X="15.25" Y="1" Width="4" />
+    <TypeIdentifier>
+      <HashCode>gAAAAQAEAAAAAIAAAAAEEAAAQAEAAAABAIAAAAAAAAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\ViewAppointmentWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Doctor.SecondaryWindows.ViewDocumentWindow" BaseTypeListCollapsed="true">
+    <Position X="11.25" Y="8" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAABAAAAAAAAAEAAAAAAAAAAACAIAQAAAAEAA=</HashCode>
+      <FileName>Views\Doctor\SecondaryWindows\ViewDocumentWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

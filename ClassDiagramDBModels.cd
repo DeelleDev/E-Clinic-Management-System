@@ -1,0 +1,137 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="FullSignature">
+  <Class Name="Clinic.DBModels.Appointment">
+    <Position X="25.75" Y="5.75" Width="4.5" />
+    <TypeIdentifier>
+      <HashCode>gICAAAAEAAIEBAEAAACAEAAAJAAgQAABAEEAAAgAYAA=</HashCode>
+      <FileName>DBModels\Appointment.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.AppointmentDiagnosis">
+    <Position X="21.5" Y="7.75" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAEBAAAAAAAAAAAAACAAAAAAAAAAAAAQAAAAAAIAAAA=</HashCode>
+      <FileName>DBModels\AppointmentDiagnosis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.AppointmentExamination">
+    <Position X="21.5" Y="1" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAABAgAAEAAAAAAAAAAAAAAAEAAAAAAAAAIAAAA=</HashCode>
+      <FileName>DBModels\AppointmentExamination.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.AppointmentService">
+    <Position X="21.5" Y="3" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAACAAAAAAAAAAAAAAAAQAAAAAJAAAAIAAAA=</HashCode>
+      <FileName>DBModels\AppointmentService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Diagnosis">
+    <Position X="21.5" Y="12" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAACAAAhAAAAAAAAAAAAAAAAAAAAIAA=</HashCode>
+      <FileName>DBModels\Diagnosis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Document">
+    <Position X="17.5" Y="4.25" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAgAAAAgAAAAAAAAAADAAAAAAAABAAAAAABAAgA=</HashCode>
+      <FileName>DBModels\Document.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Employee">
+    <Position X="25.75" Y="1" Width="4.5" />
+    <TypeIdentifier>
+      <HashCode>IgAAgGAAACAAAKAAEAAQAAAAUEAAAAAiEAAAIAACAAg=</HashCode>
+      <FileName>DBModels\Employee.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Examination">
+    <Position X="17.5" Y="12" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAAACAAAAQAAAAAAAAAAAAAAAAACAA=</HashCode>
+      <FileName>DBModels\Examination.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.FinancialAccounting">
+    <Position X="14.25" Y="8.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAACAIAACAAIAABAEAAAAAEAAAAAA=</HashCode>
+      <FileName>DBModels\FinancialAccounting.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.MedicalCard">
+    <Position X="17.5" Y="9" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>QAAwAAAAAgIAAAAABAAAAAAAQAAAAAACAIAAAAAAAAA=</HashCode>
+      <FileName>DBModels\MedicalCard.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Medication">
+    <Position X="14.25" Y="4.25" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAEAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DBModels\Medication.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Patient">
+    <Position X="17.5" Y="1" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAAASAAAIgAAAAQAAAAQAAQAAACAAAAIAAAAAg=</HashCode>
+      <FileName>DBModels\Patient.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.PrescribedMedication">
+    <Position X="21.5" Y="9.75" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAABCAAAAAACACAAAAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>DBModels\PrescribedMedication.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Schedule">
+    <Position X="14.25" Y="1" Width="3" />
+    <TypeIdentifier>
+      <HashCode>QgAAAAAAAAAEAABAAAAAAABAAEAAAAJAAAAAAAAAAAg=</HashCode>
+      <FileName>DBModels\Schedule.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Service">
+    <Position X="21.5" Y="5" Width="4" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAgAAAgAAAAIBQAEAAAAAAAAEAAAAAACAA=</HashCode>
+      <FileName>DBModels\Servicess.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Specialty">
+    <Position X="25.75" Y="11.25" Width="4.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAAAAAAIAAAAAAAAAAAQAGAAAEAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DBModels\Specialty.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.SpecialtyService">
+    <Position X="17.5" Y="7" Width="3.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAEAAAAAAAAAAIAAAAAAAAAAAAAFAIAAAA=</HashCode>
+      <FileName>DBModels\SpecialtyService.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.Time">
+    <Position X="14.25" Y="11" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEAEgAAAAAAAAAAAAAAAKAAgABAQAAAAAAEAAAA=</HashCode>
+      <FileName>DBModels\Time.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.DBModels.UserActionLog">
+    <Position X="14.25" Y="6" Width="3" />
+    <TypeIdentifier>
+      <HashCode>ABABQAAAAAAgAAAEAAAAAAgAAAAAEAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DBModels\UserActionLog.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

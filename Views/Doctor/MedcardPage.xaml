@@ -1,0 +1,370 @@
+﻿<Page x:Class="Clinic.Doctor.Medcard.MedcardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Clinic.Doctor.Medcard"
+      mc:Ignorable="d" 
+      d:DesignHeight="780" d:DesignWidth="1080"
+      Title="MedcardPage">
+
+    <Page.Resources>
+        <Style x:Key="ButtonsStyle" TargetType="{x:Type Button}">
+
+            <Setter Property="Visibility" Value="Hidden" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="FontFamily" Value="Segoe MDL2 Assets" />
+            <Setter Property="BorderBrush" Value="#00707070" />
+            <Setter Property="Background" Value="#00DDDDDD" />
+            <Setter Property="Margin" Value="3,0,3,0" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource AncestorType=Grid}, Path=IsMouseOver}" Value="True">
+                    <Setter Property="Visibility" Value="Visible" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource AncestorType=Border}, Path=IsMouseOver}" Value="True">
+                    <Setter Property="Visibility" Value="Visible" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding RelativeSource={RelativeSource AncestorType=StackPanel}, Path=IsMouseOver}" Value="True">
+                    <Setter Property="Visibility" Value="Visible" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+        <Style x:Key="ButtonsStyle2" TargetType="{x:Type Button}">
+            <Setter Property="Visibility" Value="Visible" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="HorizontalAlignment" Value="Center" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            <Setter Property="Margin" Value="3,0,3,0" />
+            <Setter Property="Background" Value="#FFA8EEC1"/>
+            <Setter Property="BorderBrush" Value="Transparent"/>
+            <Setter Property="Foreground" Value="Black"/>
+        </Style>
+    </Page.Resources>
+
+    <DockPanel>
+        <Grid DockPanel.Dock="Top">
+            <Label x:Name="MedcardName" Content="Медична картка №1010 від 24.02.2024" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" DockPanel.Dock="Top" />
+
+            <Border CornerRadius="3,3,3,3" BorderBrush="Black" BorderThickness="1,1,1,1" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,40,0"  >
+                <Button  Style="{DynamicResource ButtonsStyle2}" Click="ExportButton_Click" FontSize="16" BorderBrush="Black" BorderThickness="1,1,1,1" Margin="0,0,0,0" Background="#FF78C0E0">
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="&#xE78C;" FontFamily="Segoe MDL2 Assets" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="1,1,1,1"/>
+                        <TextBlock Text="Експорт " FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                    </StackPanel>
+                </Button>
+            </Border>
+        </Grid>
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Width="290">
+            <StackPanel DockPanel.Dock="Left">
+                <Label Content="Пацієнт" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center" />
+                <TextBlock x:Name="PatientNameBirthday"  Text="Бондаренко Микола Іванович 24.02.2024" FontSize="14" Margin="5,10,5,0" HorizontalAlignment="Center" TextWrapping="Wrap"  />
+                <Grid  Margin="5,10,5,10">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="auto" />
+                        <ColumnDefinition Width="auto"  />
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="auto"/>
+                        <RowDefinition Height="auto"/>
+                    </Grid.RowDefinitions>
+                    <Label Grid.Column="0" Grid.RowSpan="2" Content="Контакти:" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center"  />
+                    <TextBlock x:Name="PatientPhone" Grid.Column="1" Text="0999999999"  FontSize="14" Grid.Row="0" TextWrapping="Wrap"/>
+                    <TextBlock x:Name="PatientEmail" Grid.Column="1" Text="patient@mail.com"  FontSize="14" Grid.Row="1" TextWrapping="Wrap" />
+                </Grid>
+
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,0,10,0" CornerRadius="10,10,10,10" Background="#FFDBEBFF">
+                    <StackPanel>
+                        <Label Content="Алергії:" Margin="10,0,10,0" FontSize="14" FontWeight="Bold" />
+                        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,0,10,10" CornerRadius="5,5,5,5">
+                            <TextBox x:Name="AllergyTextBox" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" AcceptsTab="True" AcceptsReturn="True" TextWrapping="Wrap" Margin="-1,-1,-1,-1" BorderBrush="Transparent" FontSize="14" Width="240" Height="100" />
+                        </Border>
+                    </StackPanel>
+                </Border>
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,10,10,0" CornerRadius="10,10,10,10" Background="#FFDBEBFF">
+                    <StackPanel>
+                        <Label Content="Хронічні захворювання:" Margin="10,0,10,0" FontSize="14" FontWeight="Bold" />
+                        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,0,10,10" CornerRadius="5,5,5,5">
+                            <TextBox x:Name="ChronicIllnessesTextBox" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" AcceptsTab="True" AcceptsReturn="True" TextWrapping="Wrap" Margin="-1,-1,-1,-1" BorderBrush="Transparent" FontSize="14" Width="240" Height="100" />
+                        </Border>
+                    </StackPanel>
+                </Border>
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,10,10,0" CornerRadius="10,10,10,10" Background="#FFDBEBFF">
+                    <StackPanel>
+                        <Label Content="Примітки:" Margin="10,0,10,0" FontSize="14" FontWeight="Bold" />
+                        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,0,10,10" CornerRadius="5,5,5,5">
+                            <TextBox x:Name="NotesTextBox" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" AcceptsTab="True" AcceptsReturn="True" TextWrapping="Wrap" Margin="-1,-1,-1,-1" BorderBrush="Transparent" FontSize="14" Width="240" Height="150" />
+                        </Border>
+                    </StackPanel>
+                </Border>
+
+                <Grid Margin="40,15,50,10">
+                    <Button x:Name="saveButton" Content=" Зберегти зміни " HorizontalAlignment="Left" Click="saveButton_Click" FontSize="14" />
+                    <Button x:Name="cancelButton" Content=" Відновити " HorizontalAlignment="Right" Click="cancelButton_Click" FontSize="14" />
+
+                </Grid>
+            </StackPanel>
+
+
+        </Border>
+
+        <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2">
+            <Grid DockPanel.Dock="Right">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+                <Grid HorizontalAlignment="Left" Margin="10,10,10,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="132.5" />
+                        <ColumnDefinition Width="132.5"  />
+                        <ColumnDefinition Width="132.5"  />
+                        <ColumnDefinition Width="132.5"  />
+                        <ColumnDefinition Width="auto"/>
+
+                    </Grid.ColumnDefinitions>
+                    <Border BorderBrush="#FFD3D4FF" BorderThickness="2" CornerRadius="10" Margin="10,0,0,0" HorizontalAlignment="Left" Background="#FFD3D4FF" Width="30" Height="30">
+                        <Label Content="&#xE751;" FontFamily="Segoe MDL2 Assets" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" FontWeight="Bold" />
+                    </Border>
+                    <Label Content="Пошук:" FontSize="14" VerticalAlignment="Center" HorizontalAlignment="Right"/>
+                    <TextBox x:Name="searchTextBox1"   Grid.Column="1"  AutomationProperties.HelpText="ВВ" Width="130" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center" TextChanged="searchTextBox_TextChanged" />
+                    <Label Grid.Column="2" Content="Фільтри:" FontSize="14" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+
+                    <Grid Grid.Column="3">
+                        <ToggleButton x:Name="toggleButton" Content="Спеціальності" Margin="2,0,2,0" FontSize="14" VerticalAlignment="Center"/>
+                        <Popup x:Name="popup" IsOpen="{Binding ElementName=toggleButton, Path=IsChecked}" PlacementTarget="{Binding ElementName=toggleButton}" StaysOpen="False">
+                            <Border BorderBrush="Black" BorderThickness="1">
+                                <ListBox x:Name="specialtiesListBox"  SelectionChanged="ListBox_SelectionChanged" ItemContainerStyle="{DynamicResource ListBoxItemStyle}" SelectionMode="Multiple"/>
+                            </Border>
+                        </Popup>
+                    </Grid>
+
+
+                    <Grid Grid.Column="6" Margin="10,0,0,0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="auto" />
+                            <ColumnDefinition Width="auto"  />
+                            <ColumnDefinition Width="auto"  />
+                            <ColumnDefinition Width="auto"  />
+                        </Grid.ColumnDefinitions>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="auto"/>
+                            <RowDefinition Height="auto"/>
+                        </Grid.RowDefinitions>
+                        <Label Content="Сортувати за" FontSize="14" VerticalAlignment="Center" Grid.Column="1" Grid.Row="0" HorizontalContentAlignment="Right"/>
+
+                        <ComboBox Width="121"  x:Name="sortCriteriaComboBox1"  Grid.Column="2" FontSize="14" VerticalAlignment="Center" SelectionChanged="sortComboBox_SelectionChanged">
+                            <ComboBoxItem IsSelected="True" Content="Датою"/>
+                            <ComboBoxItem Content="ID Запису"/>
+                            <ComboBoxItem Content="Спеціальністю"/>
+                        </ComboBox>
+                    </Grid>
+                </Grid>
+
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2,2,2,2" Margin="10,5,10,10" CornerRadius="20,20,20,20" Background="#FFDBEBFF" Grid.Row="1">
+                    <StackPanel >
+                        <Grid>
+                            <Label Content="Звернення:" Margin="10,0,10,0" FontSize="16" FontWeight="Bold" />
+                            <ToggleButton x:Name="MyToggleButton" Content="Мої записи" Width="100"  VerticalAlignment="Center" FontSize="14" HorizontalAlignment="Right" Margin="0,0,20,0" Unchecked="MyToggleButton_Unchecked" Checked="MyToggleButton_Checked">
+                                <ToggleButton.Style>
+                                    <Style TargetType="ToggleButton">
+                                        <Setter Property="IsChecked" Value="False"/>
+                                        <Setter Property="Background" Value="#FFDDDDDD"/>
+                                        <Setter Property="Foreground" Value="Black"/>
+
+                                        <Style.Triggers>
+                                            <Trigger Property="IsChecked" Value="True">
+                                                <Setter Property="Background" Value="#FF0066CC"/>
+                                                <Setter Property="Foreground" Value="White"/>
+
+                                            </Trigger>
+                                        </Style.Triggers>
+                                    </Style>
+                                </ToggleButton.Style>
+                            </ToggleButton>
+                        </Grid>
+                        <Grid Margin="10,5,10,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="80" />
+                                <ColumnDefinition Width="60"  />
+                                <ColumnDefinition Width="260"  />
+
+                                <ColumnDefinition Width="280"  />
+                                <ColumnDefinition Width="60"  />
+
+                            </Grid.ColumnDefinitions>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1"  Background="White">
+                                <TextBlock Text="Дата" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="1"  Background="White">
+                                <TextBlock Text="Номер" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="2"  Background="White">
+                                <TextBlock Text="Лікар" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="3"  Background="White">
+                                <TextBlock Text="Клінічний діагноз" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+
+                        </Grid>
+
+                        <ScrollViewer VerticalScrollBarVisibility="Auto" Height="240">
+                            <ItemsControl ItemsSource="{Binding Appointments}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="10,0,10,0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="80" />
+                                                <ColumnDefinition Width="60"  />
+                                                <ColumnDefinition Width="260"  />
+
+                                                <ColumnDefinition Width="280"  />
+                                                <ColumnDefinition Width="60"  />
+                                            </Grid.ColumnDefinitions>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1"  Background="White">
+                                                <TextBlock Text="{Binding Date}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="1"  Background="White">
+                                                <TextBlock Text="{Binding AppointmentId}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="2"  Background="White">
+                                                <TextBlock TextWrapping="Wrap" Text="{Binding AppointmentEmployee.ShortNameAndSpecialty}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="3"  Background="White">
+                                                <TextBlock TextWrapping="Wrap" Text="{Binding ClinicalDiagnosis}" HorizontalAlignment="Left" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+                                            <Border Grid.Column="4" Background="#01FFFFFF">
+                                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
+                                                    <Button Content="&#xE7B3;" Style="{DynamicResource ButtonsStyle}" Click="ViewButton_Click" BorderBrush="Black" Background="#FF277BC0" Margin="3,0,3,0" FontSize="18"/>
+                                                    <Button Content="&#xE70F;" Style="{DynamicResource ButtonsStyle}" Click="EditButton_Click" BorderBrush="Black" Background="#FFF6D55C" Margin="3,0,3,0" FontSize="18"/>
+                                                </StackPanel>
+                                            </Border>
+                                        </Grid>
+
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel Orientation="Horizontal"/>
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+
+                    </StackPanel>
+                </Border>
+                <Grid HorizontalAlignment="Left" Margin="10,10,10,0" Grid.Row="2">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="132.5" />
+                        <ColumnDefinition Width="132.5"  />
+                        <ColumnDefinition Width="132.5"  />
+                        <ColumnDefinition Width="132.5"  />
+
+                    </Grid.ColumnDefinitions>
+                    <Border BorderBrush="#FFD3D4FF" BorderThickness="2" CornerRadius="10" Margin="10,0,0,0" HorizontalAlignment="Left" Background="#FFD3D4FF">
+                        <Label Content="&#xE751;" FontFamily="Segoe MDL2 Assets" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="16" FontWeight="Bold" />
+                    </Border>
+                    <Label Content="Пошук:" FontSize="14" VerticalAlignment="Center" HorizontalAlignment="Right"/>
+                    <TextBox x:Name="searchTextBox2"   Grid.Column="1"  Width="130" FontSize="14" HorizontalAlignment="Center" VerticalAlignment="Center" TextChanged="searchTextBox_TextChanged" />
+                    <Label Grid.Column="2" Content="Фільтри:" FontSize="14" VerticalAlignment="Center" HorizontalAlignment="Center"/>
+
+                    <Grid Grid.Column="3">
+                        <ToggleButton x:Name="toggleButton2" Content="Тип Документу" Margin="2,0,2,0" FontSize="14" VerticalAlignment="Center"/>
+                        <Popup x:Name="popup2" IsOpen="{Binding ElementName=toggleButton2, Path=IsChecked}" PlacementTarget="{Binding ElementName=toggleButton2}" StaysOpen="False">
+                            <Border BorderBrush="Black" BorderThickness="1">
+                                <ListBox x:Name="TypeListBox"  SelectionChanged="ListBox_SelectionChanged" ItemContainerStyle="{DynamicResource ListBoxItemStyle}" SelectionMode="Multiple"/>
+
+                            </Border>
+                        </Popup>
+                    </Grid>
+                </Grid>
+
+                <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="2" Margin="10,5,10,20" CornerRadius="30,30,30,30" Background="#FFDBEBFF" Grid.Row="3">
+                    <StackPanel>
+                        <Grid Margin="0,5,0,0">
+                            <Label Content="Документи:" Margin="10,0,10,0" FontSize="16" FontWeight="Bold" />
+                            <Border CornerRadius="3,3,3,3" BorderBrush="Black" BorderThickness="1,1,1,1" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="20,0,20,0" >
+                                <Button Style="{DynamicResource ButtonsStyle2}" Click="DocAddButton_Click" FontSize="16" BorderBrush="Black" BorderThickness="1,1,1,1" Margin="0,0,0,0" Background="#FF74D99F"  >
+                                    <StackPanel Orientation="Horizontal">
+                                        <TextBlock Text="&#xE948;" FontFamily="Segoe MDL2 Assets" FontSize="20" HorizontalAlignment="Center" VerticalAlignment="Center" Margin="1,1,1,1"/>
+                                        <TextBlock Text="Додати документ " FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </StackPanel>
+                                </Button>
+                            </Border>
+                        </Grid>
+                        <Grid Margin="10,10,10,0">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="80" />
+                                <ColumnDefinition Width="60"  />
+                                <ColumnDefinition Width="200"  />
+                                <ColumnDefinition Width="320"  />
+                                <ColumnDefinition Width="90"  />
+
+                            </Grid.ColumnDefinitions>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1"  Background="White">
+                                <TextBlock Text="Дата" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="1"  Background="White">
+                                <TextBlock Text="Номер" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="2"  Background="White">
+                                <TextBlock Text="Назва" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="3"  Background="White">
+                                <TextBlock Text="Опис/Висновок" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                            </Border>
+                        </Grid>
+                        <ScrollViewer VerticalScrollBarVisibility="Auto" Height="240">
+                            <ItemsControl ItemsSource="{Binding Documents}">
+                                <ItemsControl.ItemTemplate>
+                                    <DataTemplate>
+                                        <Grid Margin="10,0,10,0">
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="80" />
+                                                <ColumnDefinition Width="60"  />
+                                                <ColumnDefinition Width="200"  />
+                                                <ColumnDefinition Width="320"  />
+                                                <ColumnDefinition Width="90"  />
+                                            </Grid.ColumnDefinitions>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1"  Background="White">
+                                                <TextBlock Text="{Binding Date}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14" />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="1"  Background="White">
+                                                <TextBlock Text="{Binding DocumentId}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="2"  Background="White">
+                                                <TextBlock TextWrapping="Wrap" Text="{Binding DocumentName}" HorizontalAlignment="Center" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+                                            <Border BorderBrush="{DynamicResource {x:Static SystemColors.ActiveBorderBrushKey}}" BorderThickness="1" Grid.Column="3"  Background="White">
+                                                <TextBlock TextWrapping="Wrap" Text="{Binding Description}" HorizontalAlignment="Left" VerticalAlignment="Center" FontSize="14"  />
+                                            </Border>
+
+                                            <Border Grid.Column="4" Background="#01FFFFFF">
+                                                <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" >
+                                                    <Button Content="&#xE7B3;" Style="{DynamicResource ButtonsStyle}" Click="DocViewButton_Click" BorderBrush="Black" Background="#FF277BC0" Margin="3,0,3,0" FontSize="18"/>
+                                                    <Button Content="&#xE70F;" Style="{DynamicResource ButtonsStyle}" Click="DocEditButton_Click" BorderBrush="Black" Background="#FFF6D55C" Margin="3,0,3,0" FontSize="18"/>
+                                                    <Button Content="&#xE74D;" Style="{DynamicResource ButtonsStyle}" Click="DocDeleteButton_Click" Background="#FFED553B" BorderBrush="Black" FontSize="18"/>
+                                                </StackPanel>
+                                            </Border>
+                                        </Grid>
+                                    </DataTemplate>
+                                </ItemsControl.ItemTemplate>
+                                <ItemsControl.ItemsPanel>
+                                    <ItemsPanelTemplate>
+                                        <WrapPanel Orientation="Horizontal"/>
+                                    </ItemsPanelTemplate>
+                                </ItemsControl.ItemsPanel>
+                            </ItemsControl>
+                        </ScrollViewer>
+
+                    </StackPanel>
+                </Border>
+
+            </Grid>
+        </Border>
+
+    </DockPanel>
+</Page>

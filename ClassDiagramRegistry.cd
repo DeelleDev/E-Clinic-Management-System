@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1" MembersFormat="NameAndType">
+  <Class Name="Clinic.Views.Registry.ListRecordsPage" BaseTypeListCollapsed="true">
+    <Position X="10.25" Y="7.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAIAAACAAAAgIAAkQQAEAACAAAEAAAEBAAAA=</HashCode>
+      <FileName>Views\Registry\ListRecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Registry.PatientsPage" BaseTypeListCollapsed="true">
+    <Position X="10.25" Y="3" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAIAAMUAAEAACAABEAAAEAAAAA=</HashCode>
+      <FileName>Views\Registry\PatientsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.Views.Registry.ServicesRegistryPage" BaseTypeListCollapsed="true">
+    <Position X="7" Y="3" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAgAAAAAAAAAAAAEAAAkQAAEAACAAAAAAAEBAAAA=</HashCode>
+      <FileName>Views\Registry\ServicesRegistryPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.RegistryPages.Records.RecordsPage" BaseTypeListCollapsed="true">
+    <Position X="7" Y="6.5" Width="3" />
+    <TypeIdentifier>
+      <HashCode>AAAAAEQAAIAAACAAFAAIAQlQAAAFAAAAAACAAEBEAAA=</HashCode>
+      <FileName>Views\Registry\RecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Clinic.RegistryPages.Records.DoctorRecord">
+    <Position X="4" Y="7.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>IAAAAAAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Views\Registry\RecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.RegistryPages.Records.Record">
+    <Position X="4" Y="9.25" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAIAAAAAAAAAAAEAAACAAAAAABAAAEAAAAAAA=</HashCode>
+      <FileName>Views\Registry\RecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.RegistryPages.Records.Slot">
+    <Position X="13.5" Y="9.5" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAIAAgAAAgAAAAAAAABQA=</HashCode>
+      <FileName>Views\Registry\RecordsPage.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Clinic.Views.Registry.SecondaryWindows.PatientWindow">
+    <Position X="4" Y="3" Width="2.75" />
+    <TypeIdentifier>
+      <HashCode>BAAIAEAAACAAAAAAAAAUAAAAAAAQAAACAIBAJAAAAAg=</HashCode>
+      <FileName>Views\Registry\SecondaryWindows\PatientWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Clinic.Views.Registry.SecondaryWindows.SlotWindow">
+    <Position X="13.5" Y="2.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>JAAIAAAEAQABAAgCZAgMAAAAYgAgAQAAAIAAAQACAAQ=</HashCode>
+      <FileName>Views\Registry\SecondaryWindows\SlotWindow.xaml.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
